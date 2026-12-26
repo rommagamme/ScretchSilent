@@ -34,7 +34,7 @@ jobs:
 
       - name: Build Debug APK
         run: |
-          yes | buildozer -v android debug
+          buildozer -v android debug
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
