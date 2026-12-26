@@ -11,7 +11,7 @@ version = 1.0.2
 
 requirements = python3,kivy==2.3.0,pyjnius
 
-orientation = all
+orientation = portrait, landscape
 fullscreen = 0
 
 android.permissions = INTERNET,QUERY_ALL_PACKAGES,READ_EXTERNAL_STORAGE
